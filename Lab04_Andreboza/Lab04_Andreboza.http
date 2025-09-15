@@ -1,0 +1,6 @@
+@Lab04_Andreboza_HostAddress = http://localhost:5139
+
+GET {{Lab04_Andreboza_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
